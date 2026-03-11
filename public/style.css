@@ -1,0 +1,80 @@
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    max-width: 800px; 
+    margin: 40px auto; 
+    padding: 0 20px;
+    color: #333; 
+    background-color: #f4f7f6;
+}
+
+h1, h2, h3 { color: #2c3e50; }
+
+form { 
+    background: #ffffff; 
+    padding: 25px; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+}
+
+input, textarea { 
+    width: 100%; 
+    padding: 12px; 
+    margin-top: 8px; 
+    margin-bottom: 20px; 
+    border: 1px solid #ccd0d5; 
+    border-radius: 5px; 
+    box-sizing: border-box; 
+    font-family: inherit;
+}
+
+button, .btn { 
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px; 
+    background: #3498db; 
+    color: white; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+button:hover, .btn:hover { background: #2980b9; }
+
+.article-card { 
+    background: #ffffff; 
+    padding: 20px; 
+    margin-bottom: 20px; 
+    border-left: 5px solid #3498db; 
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+}
+
+.article-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    align-items: center;
+}
+
+.article-actions form {
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    background: transparent;
+}
+
+.btn-edit { background: #f39c12; }
+.btn-edit:hover { background: #e67e22; }
+
+.btn-delete { background: #e74c3c; }
+.btn-delete:hover { background: #c0392b; }
+
+.error-msg { color: #e74c3c; font-weight: bold; margin-bottom: 15px; }
+.success-msg { color: #2ecc71; font-weight: bold; margin-bottom: 15px; }
